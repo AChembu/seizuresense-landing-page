@@ -63,7 +63,9 @@ export default function CTA() {
               className="flex flex-col sm:flex-row gap-4 justify-center items-center"
             >
               <a
-                href="#"
+                href="https://github.com/AChembu/SeizureSense_main"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="px-8 py-3.5 rounded-xl bg-brand-500 text-dark-900 font-semibold text-sm hover:bg-brand-400 transition-all duration-300 shadow-lg shadow-brand-500/25 hover:shadow-brand-500/40"
               >
                 View on GitHub
